@@ -1,0 +1,14 @@
+C:\Users\Jimi\OneDrive\Desktop\repos\GradeManager\GradeManager\bin\Debug\net9.0\GradeManager.exe
+C:\Users\Jimi\OneDrive\Desktop\repos\GradeManager\GradeManager\bin\Debug\net9.0\GradeManager.deps.json
+C:\Users\Jimi\OneDrive\Desktop\repos\GradeManager\GradeManager\bin\Debug\net9.0\GradeManager.runtimeconfig.json
+C:\Users\Jimi\OneDrive\Desktop\repos\GradeManager\GradeManager\bin\Debug\net9.0\GradeManager.dll
+C:\Users\Jimi\OneDrive\Desktop\repos\GradeManager\GradeManager\bin\Debug\net9.0\GradeManager.pdb
+C:\Users\Jimi\OneDrive\Desktop\repos\GradeManager\GradeManager\obj\Debug\net9.0\GradeManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jimi\OneDrive\Desktop\repos\GradeManager\GradeManager\obj\Debug\net9.0\GradeManager.AssemblyInfoInputs.cache
+C:\Users\Jimi\OneDrive\Desktop\repos\GradeManager\GradeManager\obj\Debug\net9.0\GradeManager.AssemblyInfo.cs
+C:\Users\Jimi\OneDrive\Desktop\repos\GradeManager\GradeManager\obj\Debug\net9.0\GradeManager.csproj.CoreCompileInputs.cache
+C:\Users\Jimi\OneDrive\Desktop\repos\GradeManager\GradeManager\obj\Debug\net9.0\GradeManager.dll
+C:\Users\Jimi\OneDrive\Desktop\repos\GradeManager\GradeManager\obj\Debug\net9.0\refint\GradeManager.dll
+C:\Users\Jimi\OneDrive\Desktop\repos\GradeManager\GradeManager\obj\Debug\net9.0\GradeManager.pdb
+C:\Users\Jimi\OneDrive\Desktop\repos\GradeManager\GradeManager\obj\Debug\net9.0\GradeManager.genruntimeconfig.cache
+C:\Users\Jimi\OneDrive\Desktop\repos\GradeManager\GradeManager\obj\Debug\net9.0\ref\GradeManager.dll

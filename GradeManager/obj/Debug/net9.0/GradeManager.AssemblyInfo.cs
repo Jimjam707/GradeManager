@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GradeManager")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fb74f22318a477d6408ee29b797fda295a1ae9c9")]
 [assembly: System.Reflection.AssemblyProductAttribute("GradeManager")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GradeManager")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
